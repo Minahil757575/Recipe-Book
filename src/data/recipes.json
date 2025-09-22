@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Spaghetti Bolognese",
+    "category": "Dinner",
+    "time": "30 mins",
+    "rating": 4.7,
+    "tags": ["Italian", "Pasta"],
+    "image": "https://source.unsplash.com/400x300/?pasta",
+    "description": "Classic Italian spaghetti bolognese with rich tomato sauce and ground beef."
+  },
+  {
+    "id": 2,
+    "title": "Pancakes",
+    "category": "Breakfast",
+    "time": "20 mins",
+    "rating": 4.9,
+    "tags": ["Sweet", "Quick"],
+    "image": "https://source.unsplash.com/400x300/?pancakes",
+    "description": "Fluffy homemade pancakes served with syrup and fresh fruits."
+  },
+  {
+    "id": 3,
+    "title": "Chicken Curry",
+    "category": "Lunch",
+    "time": "40 mins",
+    "rating": 4.8,
+    "tags": ["Indian", "Spicy"],
+    "image": "https://source.unsplash.com/400x300/?curry",
+    "description": "Aromatic chicken curry with a blend of spices and creamy sauce."
+  }
+]
